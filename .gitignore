@@ -1,0 +1,44 @@
+# Next.js production build output
+.next/
+
+# Node.js dependencies
+node_modules/
+
+# misc
+.DS_Store
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+pm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# local .vscode folder
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+# next.js cache
+.next/
+
+# vercel
+.vercel/
+
+# logs
+logs/
+*.log
+
+# test coverage
+coverage/
+
+# database
+*.sqlite
+*.sqlite3
+
+# other generated files
+*.tsbuildinfo
